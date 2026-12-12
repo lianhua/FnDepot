@@ -109,19 +109,19 @@
       "distributor_url": "https://github.com/lianhua/FnDepot",
       "bug_report_url": "https://github.com/xiaohui1/mooncast/issues",
       "releases": {
-        "1.5.9": {
-          "updated_at": "2026-12-06T12:40:06Z",
+        "1.6.0": {
+          "updated_at": "2026-12-11T09:23:11Z",
           "os_min_version": "0.8.0",
           "packages": {
             "x86": {
-              "download_url": "https://raw.githubusercontent.com/lianhua/FnDepot/main/mooncast/mooncast-1.5.9-x86.fpk",
-              "sha256": "4c757d49c6b2dd8477a99b4e0b78bce9b329dbbac281ad2999113ceeb7273d94",
-              "size": 14762294
+              "download_url": "https://raw.githubusercontent.com/lianhua/FnDepot/main/mooncast/mooncast-1.6.0-x86.fpk",
+              "sha256": "e7db92cf7170d3726e2e7dc86ebdb64242078376582555b4608fadafa341bc55",
+              "size": 14801896
             },
             "arm": {
-              "download_url": "https://raw.githubusercontent.com/lianhua/FnDepot/main/mooncast/mooncast-1.5.9-arm.fpk",
-              "sha256": "5c0c7c10fb4a2c815137f1bd7268e91b975f8bf72d8b58a1c82d3d366c202c94",
-              "size": 12664604
+              "download_url": "https://raw.githubusercontent.com/lianhua/FnDepot/main/mooncast/mooncast-1.6.0-arm.fpk",
+              "sha256": "cdb26d0a32d8028b6c8b8da86ce1db93a8fdbbda1f6c6a85e7c9015cad8514ad",
+              "size": 12697528
             }
           }
         }
